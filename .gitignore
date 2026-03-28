@@ -1,0 +1,10 @@
+# Ignore everything
+*
+
+# Except these
+!lib/
+!lib/**
+!assets/
+!assets/**
+!pubspec.yaml
+!.gitignore
